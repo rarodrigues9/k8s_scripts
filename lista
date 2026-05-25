@@ -1,0 +1,3 @@
+# Comando Gerar Lista 
+
+## k get ns --no-headers | awk '{print $1}' | tr '\n' ' ' > lista_prod
